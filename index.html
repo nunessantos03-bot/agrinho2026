@@ -1,18 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/addons/p5.sound.min.js"></script>
-    
-    
-    
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <meta charset="utf-8" />
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo Agro Sustentável - Agrinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <div id="status">
+                <span>Produção: <b id="prod-val">10</b></span> | 
+                <span>Sustentabilidade: <b id="sust-val">10</b></span>
+            </div>
+        </header>
 
-  </head>
-  <body>
-    <main>
-    </main>
-    <script src="sketch.js"></script>
-  </body>
+        <div id="board">
+            </div>
+
+        <div id="controls">
+            <button onclick="rollDice()" id="dice-btn">Lançar Dado</button>
+            <p id="message">Clique no dado para começar sua jornada!</p>
+        </div>
+    </div>
+
+    <div id="modal" class="hidden">
+        <div class="modal-content">
+            <h2 id="modal-title">Evento!</h2>
+            <p id="modal-text"></p>
+            <div id="options"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo Agro Sustentável - Agrinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <div id="status">
+                <span>Produção: <b id="prod-val">10</b></span> | 
+                <span>Sustentabilidade: <b id="sust-val">10</b></span>
+            </div>
+        </header>
+
+        <div id="board">
+            </div>
+
+        <div id="controls">
+            <button onclick="rollDice()" id="dice-btn">Lançar Dado</button>
+            <p id="message">Clique no dado para começar sua jornada!</p>
+        </div>
+    </div>
+
+    <div id="modal" class="hidden">
+        <div class="modal-content">
+            <h2 id="modal-title">Evento!</h2>
+            <p id="modal-text"></p>
+            <div id="options"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
